@@ -23,12 +23,12 @@ sensor readings.
 
 ## Pin Connections
 
-| Component | ESP32 Pin |
-|-----------|-----------|
-| LDR VCC   | 3V3       |
-| LDR GND   | GND       |
-| LDR AO    | GPIO 34   |
-| LED       | GPIO 25   |
+ Component    ESP32 Pin 
+
+  LDR VCC     3V3       
+  LDR GND     GND       
+  LDR AO      GPIO 34   
+  LED         GPIO 25   
 
 ## Working Principle
 1. The LDR detects environmental light.
@@ -47,7 +47,7 @@ The sensor is read every 500 milliseconds.
 - GitHub
 
 ## Simulation
-Wokwi Project: ADD_YOUR_WOKWI_LINK_HERE
+Wokwi Project: https://wokwi.com/projects/483451056092427265
 
 ## Project Files
 - sketch.ino: ESP32 source code
@@ -60,6 +60,3 @@ environmental light conditions.
 
 ## Author
 Vighnesh Achpal
-
-## Internship
-UpStartInterns - Task 01
